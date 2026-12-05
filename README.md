@@ -8,7 +8,7 @@
 
 An interactive, single-page executive analytics dashboard tracking U.S. solar electricity generation, state-level residential adoption, seasonal output patterns, utility-scale capacity additions, and installed pricing benchmarks across 2025–2026.
 
-**Live Demo:** [View Dashboard on Render](https://your-app-name.onrender.com) *(replace with your Render URL)*
+**Live Demo:** [View Dashboard on Render](https://us-solar-energy-usage.onrender.com)
 
 ---
 
