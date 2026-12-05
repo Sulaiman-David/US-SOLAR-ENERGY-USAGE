@@ -82,10 +82,10 @@ Because the application has zero build steps or external backend dependencies, y
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/Sulaiman-David/](https://github.com/Sulaiman-David/)<your-repo-name>.git
-   cd <your-repo-name>
+   git clone https://github.com/Sulaiman-David/US-SOLAR-ENERGY-USAGE.git
+   cd US-SOLAR-ENERGY-USAGE
    ```
-2. Open `index.html` (or `us_solar_dashboard_2026.html`) directly in any modern browser, or serve it with a local server:
+2. Open `index.html` directly in any modern browser, or serve it with a local server:
    ```bash
    npx serve .
    # or with Python
@@ -116,7 +116,7 @@ Metrics and market outlook indicators are synthesised from public U.S. energy in
 
 ## Author
 
-**Eyam David Sulaiman**  
+**David Eyam**  
 Data Analyst | MIS & Reporting Automation Specialist  
 
 * **Portfolio:** [datascienceportfol.io/edave](https://www.datascienceportfol.io/edave)
